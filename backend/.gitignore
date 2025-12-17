@@ -1,0 +1,99 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===============================
+# Node.js
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.local
+.env.development
+.env.production
+
+# ===============================
+# Vite / React
+# ===============================
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# ===============================
+# Redux Toolkit
+# (no specific build files, covered by build dirs)
+# ===============================
+
+# ===============================
+# Backend (Express / Node)
+# ===============================
+build/
+coverage/
+logs/
+*.log
+
+# ===============================
+# MongoDB
+# ===============================
+data/
+*.mongodb
+*.db
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDEs
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# Testing
+# ===============================
+jest.config.ts
+cypress/videos/
+cypress/screenshots/
+
+# ===============================
+# Misc
+# ===============================
+.cache/
+.temp/
